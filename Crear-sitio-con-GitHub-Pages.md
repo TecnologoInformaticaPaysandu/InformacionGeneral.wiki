@@ -2,7 +2,7 @@
 
 > Se puede crear un sitio para el usuario o organización o para cada proyecto (repositorio) en particular
 
-1. Crear un repositorio cuyo nombre sea el del nombre_usuario.github.io
+1. Crear un repositorio cuyo nombre sea `nombre_usuario.github.io`
 2. Clonar el repositorio 
 
    > necesita tener [GIT](https://github.com/TecnologoInformaticaPaysandu/InformacionGeneral/wiki/Instalar-GIT) instalado en su pc
